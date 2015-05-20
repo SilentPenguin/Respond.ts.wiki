@@ -6,6 +6,8 @@ Respond.to.sender<T>(sender: ISender<T>).with.receiver(receiver: IReceiver<T>) =
 
 Creates an [`IConnection<T>`](./IConnection) between `sender` and `receiver`. This connection will be activated whenever `sender` is called. If the connection already exists, it will be returned instead.
 
+The return type of `sender` must match the argument accepted by `receiver`.
+
 ```Typescript
 class MyClass {
     @sender
@@ -25,6 +27,8 @@ Respond.to.sender<T>(sender: ISender<T>).with.function(func: (value: T) => any) 
 ```
 
 Uses a function as a receiver instead of a method.
+
+The return type of `sender` must match the argument accepted by `receiver`.
 
 ```Typescript
 class MyClass {
