@@ -25,7 +25,7 @@ class MyClass {
 ### Withhold Function
 
 ```Typescript
-Listen.to.sender<T extends Function>(sender: T).withhold.function(func: T) : IConnection<T>;
+Respond.to.sender<T>(sender: T).withhold.function(func: (value: T) => any) : IConnection<T>;
 ```
 
 Removes a function connection.
