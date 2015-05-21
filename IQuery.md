@@ -13,7 +13,7 @@ interface IQuery<T>
 | [`pair`](./Pair)         | Pairs two sender results, The receiver will be called every time a sender is called.                    |
 | [`skip`](./Skip)         | Skips over items, the receiver will not be called for skipped items.   |
 | [`take`](./Take)         | Takes specific items, the receiver will ignore other items.            |
-| [`unique`](./Skip)       | only triggers the receiver if the value received is new.               |
+| [`unique`](./Unique)       | only triggers the receiver if the value received is new.               |
 | [`with`](./With)         | Constructs new connections.                                            |
 | [`zip`](./Zip)           | Pairs items from two senders. The receiver will only be called each time both senders provide a value. |
 | [`withhold`](./Withhold) | Destroys previous connections.                                         |
