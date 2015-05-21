@@ -9,7 +9,7 @@
 - [pair](./Pair)
 - [skip](./Skip)
 - [take](./Take)
-- [unique](./Skip)
+- [unique](./Unique)
 - [with](./With)
 - [withhold] (./Withhold)
 - [zip](./Zip)
