@@ -41,5 +41,3 @@ Throughout the documentation, examples are given for functions, and the result o
 ## How Respond.ts Works
 
 Respond.ts uses decorators to create getter properties. The getter is put in place of your own method. The getter when called then provides a context for `this`. When you call `instance.sender` or `instance.receiver` on a bound method the getter assigned by the decorator is then used to wrap the current `this` context of the getter with the prototype method. The linking functionality is then applied in place of the getter.
-
-For each connection made, a connection object is created, and the connection is added to both the sender and receiver. The final callable provided by the `@sender` then simply iterates all of the connections, triggering them in turn.
