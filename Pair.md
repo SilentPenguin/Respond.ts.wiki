@@ -21,7 +21,7 @@ senderOne(6); //receiver called with pair { source: 6, target: 5}
 ### Pair With If
 
 ```typescript
-pair.with<TWith>(array: ISender<TWith>).if(func: IFilter<IPairing<T, TWith>>): IQuery<IPairing<T, TWith>>
+pair.with<TWith>(sender ISender<TWith>).if(func: IFilter<IPairing<T, TWith>>): IQuery<IPairing<T, TWith>>
 ```
 
 Performs the same action as pairing, however the pair is tested using the filter before being included in the set.
