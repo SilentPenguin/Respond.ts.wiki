@@ -26,10 +26,10 @@ Excludes sender messages that match the given filter.
 
 ```typescript
 Respond.to.sender(sender).skip.if(value => value == 3).with.receiver(receiver);
-sender(1); //receiver not called yet
-sender(2); //receiver still not called
-sender(3); //receiver now called with sender(3)
-sender(4); //receiver not called again
+sender(1); //receiver called with: receiver(1)
+sender(2); //receiver called with: receiver(2)
+sender(3); //receiver is not called
+sender(4); //receiver called with: receiver(4)
 ```
 
 ### Skip If Not
@@ -43,10 +43,10 @@ Excludes sender messages that do not match the given filter.
 
 ```typescript
 Respond.to.sender(sender).skip.if.not(value => value == 3).with.receiver(receiver);
-sender(1); //receiver called with: receiver(1)
-sender(2); //receiver called with: receiver(2)
-sender(3); //receiver is not called
-sender(4); //receiver called with: receiver(4)
+sender(1); //receiver not called yet
+sender(2); //receiver still not called
+sender(3); //receiver now called with sender(3)
+sender(4); //receiver not called again
 ```
 
 ### Skip While
