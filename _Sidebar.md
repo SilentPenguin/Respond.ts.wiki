@@ -2,12 +2,17 @@
 
 ### [to] (./To)
 
-### [ISenderQuery] (./ISenderQuery)
+### [IQuery] (./IQuery)
 
+- [as](./As)
+- [mix](./Mix)
+- [pair](./Pair)
+- [skip](./Skip)
+- [take](./Take)
+- [unique](./Skip)
 - [with](./With)
 - [withhold] (./Withhold)
-
-### [IConnection] (./IConnection)
+- [zip](./Zip)
 
 ### [@sender] (./Sender)
 
