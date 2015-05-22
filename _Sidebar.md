@@ -4,15 +4,16 @@
 
 ### [IQuery] (./IQuery)
 
-- [as](./As)
-- [mix](./Mix)
-- [pair](./Pair)
-- [skip](./Skip)
-- [take](./Take)
-- [unique](./Unique)
-- [with](./With)
-- [withhold] (./Withhold)
-- [zip](./Zip)
+- [as](./IQuery.As)
+- [flatten](./IQuery.Flatten)
+- [mix](./IQuery.Mix)
+- [pair](./IQuery.Pair)
+- [skip](./IQuery.Skip)
+- [take](./IQuery.Take)
+- [unique](./IQuery.Unique)
+- [with](./IQuery.With)
+- [withhold] (./IQuery.Withhold)
+- [zip](./IQuery.Zip)
 
 ### [@sender] (./Sender)
 
