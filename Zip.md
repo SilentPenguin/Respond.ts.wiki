@@ -25,7 +25,7 @@ senderTwo(5); //receiver called with pair { source: 6, target: 5}
 zip.with<TWith>(sender ISender<TWith>).if(func: IFilter<IPairing<T, TWith>>): IQuery<IPairing<T, TWith>>
 ```
 
-Performs the same action as zip, however the pair is tested using the filter before being sent.
+Performs the same action as zip, however the pair is tested using the filter before being sent. The receiver will be called once both pairs are valid.
 
 
 ```typescript
@@ -34,7 +34,7 @@ senderOne(3); //receiver not called
 senderOne(4); //receiver has yet to be called
 senderTwo(5); //receiver still not called
 senderOne(6); //receiver called with pair { source: 6, target: 5}
-senderTwo(4); //receiver still not called
-senderOne(7); //receiver still not going to be called
-senderTwo(5); //receiver called with pair { source: 6, target: 7}
+senderOne(4); //receiver still not called
+senderTwo(7); //receiver still not going to be called
+senderOne(5); //receiver called with pair { source: 5, target: 7}
 ```
