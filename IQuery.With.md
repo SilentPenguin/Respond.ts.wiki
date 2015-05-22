@@ -23,7 +23,7 @@ class MyClass {
 ### With Function
 
 ```Typescript
-Respond.to.sender<T>(sender: ISender<T>).with.function(func: (value: T) => any) : IConnection<T>;
+Respond.to.sender<T>(sender: ISender<T>).with.function(func: (value: T) => any): void;
 ```
 
 Uses a function as a receiver instead of a method.
