@@ -41,7 +41,7 @@ Adding queries into the mixture can produce a wide variety of results. The code 
 ```typescript
 var handler = new InputHandler();
 Respond.to.sender(mySender)
-       .pair.with(myOtherSender).if(pair => pair.source == false)
+       .zip.with(myOtherSender).if(pair => pair.source == false)
        .as(pair => pair.target)
        .take(4)
        .with.receiver(myReceiver);
