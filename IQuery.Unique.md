@@ -1,4 +1,4 @@
-the ```unique``` subset contains a couple of methods intended to filter out similar sender messages.
+the `unique` subset contains a couple of methods intended to filter out similar sender messages.
 
 ### Unique
 
