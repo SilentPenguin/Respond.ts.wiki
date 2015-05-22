@@ -15,6 +15,6 @@ interface IQuery<T>
 | [`skip`](./IQuery.Skip)  | Skips over items, the receiver will not be called for skipped items.   |
 | [`take`](./IQuery.Take)  | Takes specific items, the receiver will ignore other items.            |
 | [`unique`](./IQuery.Unique) | only triggers the receiver if the value received is new.            |
-| [`with`](./IQuery.With)  | Constructs new connections.                                            |
+| [`with`](./IQuery.With)  | Connects a receiver to the stream.                                     |
 | [`withhold`](./IQuery.Withhold) | Destroys previous connections.                                  |
 | [`zip`](./IQuery.Zip)    | Pairs items from two senders. The receiver will only be called each time both senders provide a value. |
