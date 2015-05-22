@@ -36,7 +36,18 @@ Respond.to.sender(handler.keyPress).with.receiver(handler.handleKeyPress);
 
 Once everything is connected up, calls to `handler.keyPress(key: number)` will then trigger a corresponding call in `handler.handleKeyPress(key: string)`.
 
-Throughout the documentation, examples are given for functions, and the result of a query is shown as an array.
+Adding queries into the mixture can produce a wide variety of results. The code below calls myReceiver with the value of myOtherSender for the first four calls to mySender that are false.
+
+```typescript
+var handler = new InputHandler();
+Respond.to.sender(mySender)
+       .pair.with(myOtherSender).if(pair => pair.source == false)
+       .as(pair => pair.target)
+       .take(4)
+       .with.receiver(myReceiver);
+```
+
+Throughout the documentation, examples are given for functions, and the result of a query is shown with the resulting calls to the receiver.
 
 ## How Respond.ts Works
 
