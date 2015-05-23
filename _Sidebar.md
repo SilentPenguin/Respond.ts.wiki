@@ -6,6 +6,7 @@
 
 - [as](./IQuery.As)
 - [flatten](./IQuery.Flatten)
+- [group](./IQuery.Group)
 - [mix](./IQuery.Mix)
 - [pair](./IQuery.Pair)
 - [skip](./IQuery.Skip)
