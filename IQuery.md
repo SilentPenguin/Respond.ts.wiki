@@ -10,9 +10,10 @@ interface IQuery<T>
 |--------------------------|------------------------------------------------------------------------|
 | [`as`](./IQuery.As)      | Converts from one sender type to another.                              |
 | [`flatten`](./IQuery.Flatten) | Converts an array element into messages.                          |
-| [`group`](./IQuery.Group) | Groups a sender, by another sender's output.                             |
+| [`group`](./IQuery.Group) | Groups a sender's output, by another sender's output.                 |
 | [`mix`](./IQuery.Mix)    | Combines two senders into one.                                         |
 | [`pair`](./IQuery.Pair)  | Pairs two sender results, The receiver will be called every time a sender is called. |
+| [`queue`](./IQuery.Queue) | Buffers a sender, to be released later.                               |
 | [`skip`](./IQuery.Skip)  | Skips over items, the receiver will not be called for skipped items.   |
 | [`take`](./IQuery.Take)  | Takes specific items, the receiver will ignore other items.            |
 | [`unique`](./IQuery.Unique) | only triggers the receiver if the value received is new.            |
