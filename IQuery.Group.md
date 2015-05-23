@@ -28,3 +28,17 @@ Respond.to.sender(sender).group.of(2).with.receiver(receiver);
 sender(1);
 sender(2); //receiver is called with { key: 2, values: [1, 2] }
 ```
+
+### Group For
+
+```typescript
+group.for(time: number): IQuery<IGrouping<number, T>
+```
+
+Groups items of an IQuery into an [IGrouping](./IGrouping), where the key time waited for the group to be created. The group is sent once `time` milliseconds have elapsed without receiving a message.
+
+```typescript
+Respond.to.sender(sender).group.for(100).with.receiver(receiver);
+sender(1);
+sender(2); //receiver is called with { key: 100, values: [1, 2] } if no other calls are made to sender;
+```
