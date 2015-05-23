@@ -9,6 +9,7 @@
 - [group](./IQuery.Group)
 - [mix](./IQuery.Mix)
 - [pair](./IQuery.Pair)
+- [queue](./IQuery.Queue)
 - [skip](./IQuery.Skip)
 - [take](./IQuery.Take)
 - [unique](./IQuery.Unique)
