@@ -51,7 +51,7 @@ sender(2); //receiver is called with { key: 100, values: [1, 2] } if no other ca
 group.when<TKey>(sender: ISender<TKey>): IQuery<IGrouping<TKey, T>
 ```
 
-Groups items of an IQuery into an IGrouping, where the key for that group is selected using the sender. All messages received prior to the grouping sender being sent, are stored together. When the value of sender changes, a new group is sent to the next receivers, with the key matching the new value of the sender. If the value returned by trigger is undefined, the group is always sent.
+Groups items of an IQuery into an IGrouping, where the key for that group is selected using the sender. All messages received prior to the grouping sender being sent, are stored together. When the sender is called, a new group is sent to the next receivers, with the key matching the new value of that sender.
 
 ```typescript
 Respond.to.sender(sender).group.when(trigger).with.receiver(receiver);
