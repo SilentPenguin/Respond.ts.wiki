@@ -11,6 +11,8 @@ interface IQuery<T>
 | [`as`](./IQuery.As)      | Converts from one sender type to another.                              |
 | [`flatten`](./IQuery.Flatten) | Converts an array element into messages.                          |
 | [`group`](./IQuery.Group) | Groups a sender's output, by another sender's output.                 |
+| [`maximum`](./IQuery.Maximum) | Returns the largest value received so far.                        |
+| [`minimum`](./IQuery.Minimum) | Returns the lowest value received so far.                         |
 | [`mix`](./IQuery.Mix)    | Combines two senders into one.                                         |
 | [`pair`](./IQuery.Pair)  | Pairs two sender results, The receiver will be called every time a sender is called. |
 | [`queue`](./IQuery.Queue) | Buffers a sender, to be released later.                               |
