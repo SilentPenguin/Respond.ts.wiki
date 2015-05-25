@@ -44,3 +44,18 @@ Respond.to.sender(sender).group.for(100).with.receiver(receiver);
 sender(1);
 sender(2); //receiver is called with { key: 100, values: [1, 2] } if no other calls are made to sender;
 ```
+
+### Group When
+
+```typescript
+group.when<TKey>(sender: ISender<TKey>): IQuery<IGrouping<TKey, T>
+```
+
+Groups items of an IQuery into an IGrouping, where the key for that group is selected using the sender. All messages received prior to the grouping sender being sent, are stored together in a group. When the value of sender changes, a new group is sent to the next receivers, with the key matching the new value of the sender.
+
+```typescript
+Respond.to.sender(sender).group.by(trigger).with.receiver(receiver);
+sender(1);
+sender(2);
+trigger(3); //receiver is called with { key: 3, values: [1, 2] }
+```
