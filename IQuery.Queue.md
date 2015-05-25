@@ -51,7 +51,7 @@ sender(2); //receiver is called with receiver(1) then receiver(2) if no other ca
 queue.when<TKey>(sender: ISender<TKey>): IQuery<T>
 ```
 
-Queues all messages until the value for sender changes. When the value of sender changes, the queue is flushed, with the key matching the new value of the sender. If the value returned by trigger is undefined, the queue is flushed.
+Queues all messages until the value for sender changes. When the sender is called, the queue is flushed.
 
 ```typescript
 Respond.to.sender(sender).queue.when(trigger).with.receiver(receiver);
