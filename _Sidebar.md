@@ -5,6 +5,7 @@
 ### [IQuery] (./IQuery)
 
 - [as](./IQuery.As)
+- [count](./IQuery.Count)
 - [flatten](./IQuery.Flatten)
 - [group](./IQuery.Group)
 - [maximum](./IQuery.Maximum)
