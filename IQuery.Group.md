@@ -3,16 +3,16 @@ The `group` subset contains means of grouping messages, to be returned at a futu
 ### Group By
 
 ```typescript
-group.by<TKey>(sender: ISender<TKey>): IQuery<IGrouping<TKey, T>
+group.by<TKey>(func: IConverter<T, TKey>): IQuery<IGrouping<TKey, T>
 ```
 
-Groups items of an IQuery into an [IGrouping](./IGrouping), where the key for that group is selected using the sender. All messages received prior to the grouping sender being sent, are stored together in a group.
+Groups items of an IQuery into an [IGrouping](./IGrouping), where the key for that group is selected using a key selector. All messages received prior to the value of the key selector TKey changing are sent as a group.
 
 ```typescript
-Respond.to.sender(sender).group.by(trigger).with.receiver(receiver);
+Respond.to.sender(sender).group.by(value => value < 3).with.receiver(receiver);
 sender(1);
 sender(2);
-trigger(3); //receiver is called with { key: 3, values: [1, 2] }
+sender(3); //receiver is called with { key: true, values: [1, 2] }
 ```
 
 ### Group Of
