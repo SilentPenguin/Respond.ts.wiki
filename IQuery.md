@@ -9,6 +9,7 @@ interface IQuery<T>
 | Property                 | Description                                                            |
 |--------------------------|------------------------------------------------------------------------|
 | [`as`](./IQuery.As)      | Converts from one sender type to another.                              |
+| [`count`](./IQuery.Count) | Counts the messages received.                                         |
 | [`flatten`](./IQuery.Flatten) | Converts an array element into messages.                          |
 | [`group`](./IQuery.Group) | Groups a sender's output, by another sender's output.                 |
 | [`maximum`](./IQuery.Maximum) | Returns the largest value received so far.                        |
