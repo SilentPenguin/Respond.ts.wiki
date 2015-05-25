@@ -7,6 +7,8 @@
 - [as](./IQuery.As)
 - [flatten](./IQuery.Flatten)
 - [group](./IQuery.Group)
+- [maximum](./IQuery.Maximum)
+- [minimum](./IQuery.Minimum)
 - [mix](./IQuery.Mix)
 - [pair](./IQuery.Pair)
 - [queue](./IQuery.Queue)
