@@ -45,7 +45,7 @@ sender(1);
 sender(2); //receiver is called with receiver(1) then receiver(2) if no other calls are made to sender;
 ```
 
-### Group When
+### Queue When
 
 ```typescript
 queue.when<TKey>(sender: ISender<TKey>): IQuery<T>
