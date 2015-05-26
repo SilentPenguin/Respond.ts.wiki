@@ -6,7 +6,7 @@ Respond.to.sender<T extends Function>(sender: ISender<T>): IQuery<T>
 ```
 Creates an [`IQuery`](./IQuery). giving you access to a whole multitude of functions
 
-### Respond To Sender
+### Respond To Interval
 ```Typescript
 Respond.to.interval(ms: number): IQuery<T>
 ```
@@ -14,4 +14,14 @@ Creates a sender which will trigger every `ms` milliseconds. The value output is
 
 ```typescript
 Respond.to.interval(1000).with.receiver(time => console.log(time));
+```
+
+### Respond To Property
+```Typescript
+Respond.to.property(ms: number): IQuery<T>
+```
+Creates a stream which will publish every time property is assigned.
+
+```typescript
+Respond.to.property(myObject.myProperty).with.receiver(time => console.log(time));
 ```
