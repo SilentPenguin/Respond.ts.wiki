@@ -1,4 +1,4 @@
-the `count` subset counts the number of items passed through the stream.
+the `count` subset counts the number of items that have passed through the stream.
 
 ### Count
 
