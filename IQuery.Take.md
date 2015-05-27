@@ -36,7 +36,7 @@ sender(4); //receiver not called again
 
 ```typescript
 take.if.not(func: IFilter<T>): IQuery<T>
-take.if(func: IFilter<T>): IQuery<T>
+skip.if(func: IFilter<T>): IQuery<T>
 ```
 
 Includes sender messages that do not match the given filter.
@@ -56,7 +56,7 @@ take.while(func: IFilter<T>): IQuery<T>
 take.until.not(func: IFilter<T>): IQuery<T>
 ```
 
-Includes messages while the given filter is met.
+Includes messages while the given filter is met. Once the condition is not met, the connection will be unsubscribed.
 
 ```typescript
 Respond.to.sender(sender).take.while(value => value != 3).with.receiver(receiver);
@@ -73,7 +73,7 @@ take.until(func: IFilter<T>): IQuery<T>
 take.while.not(func: IFilter<T>): IQuery<T>
 ```
 
-Includes sender messages until the given filter is met.
+Includes sender messages until the given filter is met. Once the condition is met, the connection will be unsubscribed.
 
 ```typescript
 Respond.to.sender(sender).take.until(value => value == 2).with.receiver(receiver);
