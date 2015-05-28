@@ -17,6 +17,7 @@
 - [take](./IQuery.Take)
 - [unique](./IQuery.Unique)
 - [with](./IQuery.With)
+- [withhold](./IQuery.Withhold)
 - [zip](./IQuery.Zip)
 
 ### [@sender] (./Sender)
