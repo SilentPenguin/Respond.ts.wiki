@@ -43,3 +43,26 @@ var instance = new MyClass();
 Respond.to.sender(instance.sender).with.function(MyReceiver);
 Respond.to.sender(instance.sender).withhold.function(MyReceiver);
 ```
+
+### Withhold Property
+
+```Typescript
+Respond.to.sender<T>(sender: ISender<T>).withhold.property(property: T): void;
+```
+
+Uses a property as a receiver instead of a method.
+
+```Typescript
+class MyClass {
+    @property
+    value: any;
+    @sender
+    sender(value: any): any{ return value + 1; }
+}
+
+function MyReceiver(value: any) { }
+
+var instance = new MyClass();
+Respond.to.sender(instance.sender).with.property(instance.value);
+Respond.to.sender(instance.sender).withhold.property(instance.value);
+```
