@@ -1,3 +1,5 @@
+The `with` subset subscribes receivers to a sender.
+
 ### With Receiver
 
 ```Typescript
