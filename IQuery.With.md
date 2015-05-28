@@ -6,7 +6,7 @@ The `with` subset subscribes receivers to a sender.
 Respond.to.sender<T>(sender: ISender<T>).with.receiver(receiver: IReceiver<T>) => any) : void;
 ```
 
-Creates an connection between `sender` and `receiver`. This connection will be activated whenever `sender` is called. If the connection already exists, it will be returned instead.
+Creates an connection between `sender` and `receiver`. This connection will be activated whenever `sender` is called.
 
 The return type of `sender` must match the argument accepted by `receiver`.
 
