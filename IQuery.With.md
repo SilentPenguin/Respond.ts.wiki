@@ -43,3 +43,28 @@ function MyReceiver(value: any) { }
 var instance = new MyClass();
 Respond.to.sender(instance.sender).with.function(MyReceiver);
 ```
+
+
+### With Property
+
+```Typescript
+Respond.to.sender<T>(sender: ISender<T>).with.property(property: T): void;
+```
+
+Uses a property as a receiver instead of a method.
+
+The return type of `sender` must match the type of `receiver`.
+
+```Typescript
+class MyClass {
+    @property
+    value: any;
+    @sender
+    sender(value: any): any{ return value + 1; }
+}
+
+function MyReceiver(value: any) { }
+
+var instance = new MyClass();
+Respond.to.sender(instance.sender).with.property(instance.value);
+```
