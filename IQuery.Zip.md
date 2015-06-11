@@ -8,7 +8,7 @@ zip.with<TWith>(sender: ISender<TWith>): IQuery<IPairing<T, TWith>>
 
 Pairs each call of one sender, with another sender. These calls can be performed out of order. When both senders have provided a value, a pair will be sent. For a new pair to be sent, both callers must be triggered.
 
-If you require both senders to be called for a pair to be created, please refer to [zip](./Zip)
+If you require either sender to trigger a message, please refer to [pair](./IQuery.Pair)
 
 ```typescript
 Respond.to.sender(senderOne).zip.with(senderTwo).with.receiver(receiver);
