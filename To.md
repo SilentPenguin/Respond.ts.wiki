@@ -18,10 +18,10 @@ Respond.to.interval(1000).with.receiver(time => console.log(time));
 
 ### Respond To Property
 ```Typescript
-Respond.to.property(ms: number): IQuery<T>
+Respond.to.property(property: any): IQuery<T>
 ```
-Creates a stream which will publish every time property is assigned.
+Creates a stream which will publish whenever the property is assigned. The Property must be marked with the [`@property`](./Property) decorator.
 
 ```typescript
-Respond.to.property(myObject.myProperty).with.receiver(time => console.log(time));
+Respond.to.property(myObject.myProperty).with.receiver(setValue => console.log(setValue));
 ```
